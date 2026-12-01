@@ -1,0 +1,13 @@
+---
+title: Governance of the Digital Economy
+date: '2026-10-31'
+description: Reading-group contribution on Chapter 9 of Introduction to Computational Political Science.
+categories: [Reading group, Public engagement]
+---
+**数字经济治理**
+
+*Computing the Future* (计算·未来), Session 9 · Reading-group leader
+
+Chapter 9 of 《计算政治学概论》. I contributed as a reading-group leader, discussing governance of the digital economy.
+
+Organised by Computational Political Science Community and 政治学理论志; livestreamed on WeChat Channels.
