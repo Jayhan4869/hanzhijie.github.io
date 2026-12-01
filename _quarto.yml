@@ -1,33 +1,35 @@
 project:
   type: website
   output-dir: docs
-  
+  resources:
+    - Zhijie_CV.pdf
 website:
-  page-navigation: true
-  title: "Zhijie Han"
-  site-url: https://hanzhijie.github.io
+  title: Zhijie Han
+  site-url: https://jayhan4869.github.io/hanzhijie.github.io/
   favicon: images/site-logo.png
-  repo-url: https://github.com/hanzhijie/hanzhijie.github.io
-  repo-actions: [edit, issue]
-  
-  page-footer:
-    right: |
-      Made with [Quarto](https://quarto.org/)<br>
-    
-  navbar: 
-    background: "#A9CCE3"
+  navbar:
+    background: "#ffffff"
+    foreground: "#24384a"
     search: true
-    right: 
-      - text: "Home"
+    right:
+      - text: About
         href: index.qmd
-      - text: "Publications"
-        href: publications.qmd
-      - text: "CV"
-        href: CV.pdf
-
+      - text: Research
+        href: research.qmd
+      - text: Activities
+        href: activities.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: CV
+        href: CV.md
+      - text: Contact
+        href: contact.qmd
+  page-footer:
+    left: "© Zhijie Han"
+    right: Built with [Quarto](https://quarto.org/)
 format:
   html:
-    theme: styles.scss
-    toc: true            # 启用目录
-    toc-position: right  # 将目录放置在页面的右侧
-    toc-depth: 3         # 设置目录的深度，数字越大，目录越详细
+    theme: [cosmo, styles.scss]
+    toc: false
+    page-layout: article
+    date-format: D MMM YYYY
