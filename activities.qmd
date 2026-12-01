@@ -1,0 +1,32 @@
+---
+title: Activities
+listing:
+  contents: activities/*.qmd
+  sort: date desc
+  type: default
+  fields: [date, title, description]
+  sort-ui: true
+  filter-ui: true
+  categories: true
+  id: activities-list
+---
+Selected academic presentations, reading-group contributions and public engagement.
+
+::: {#activities-list}
+:::
+
+## Reading-group announcements
+
+Official WeChat announcements for the three “计算·未来” reading-group sessions, listed together in the order supplied by the author.
+
+- [Original announcement 1 (WeChat, in Chinese)](https://mp.weixin.qq.com/s/8Cx91v6YTYAqX2vdu6oVZg)
+- [Original announcement 2 (WeChat, in Chinese)](https://mp.weixin.qq.com/s/o-bjosM6r70DFlzWUDmypg)
+- [Original announcement 3 (WeChat, in Chinese)](https://mp.weixin.qq.com/s/OCif4FKNg3SwpN8x5iBxfA)
+
+## Selected conference presentations
+
+- April 2026 — MPSA Annual Conference, Chicago. *Fiscal Pressure and Tax Governance: How Land Tax Effort Distorts Collection Efficiency in China*.
+- March 2026 — PSA Annual Conference, Oxford. *Digital Discipline? Data-Governance Institution Reform and Local Financing Costs in China*.
+- April 2025 — MPSA Annual Conference, Chicago. *Loyalty versus Expertise: Cadre Promotions in China Before and After the 2018 Institutional Reform*.
+- October 2024 — International Conference on Political Sociology, Bologna. *Democracy, Populism and Vanguardism: The Crisis of Modern Party Theory*.
+- November 2023 — International Forum on Socialism, Guangxi. *The Role of Political Leadership and Party Institutionalization in China’s Modernization*.
