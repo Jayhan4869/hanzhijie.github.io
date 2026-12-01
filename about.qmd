@@ -1,5 +1,4 @@
 ---
-title: "About"
+title: About
 ---
-
-韩志杰的个人主页
+For my current biography and academic background, please see the [home page](index.qmd).
