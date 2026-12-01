@@ -1,0 +1,13 @@
+---
+title: Algorithmic Politics and Governance
+date: '2026-11-28'
+description: Reading-group contribution on algorithmic risks, transparency, accountability and governance.
+categories: [Reading group, Public engagement]
+---
+**算法政治：智能时代国家治理的技术变革与风险调适**
+
+*Computing the Future* (计算·未来), Season 2, Session 13 · Reading-group leader
+
+Chapter 14 of 《计算政治学概论》. As one of three reading-group leaders, I led Sections 4–5 on algorithmic risks and governance responses, discussing algorithmic power, transparency, accountability, review and institutional oversight.
+
+Organised by Computational Political Science Community and 政治学理论志; livestreamed on WeChat Channels.
