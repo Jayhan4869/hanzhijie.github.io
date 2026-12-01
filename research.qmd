@@ -1,0 +1,37 @@
+---
+title: Research
+---
+
+My research focuses on digital governance and the political economy of development in China, building on my earlier work on Chinese Communist Party history and organisation. Across these areas, I am interested in how political institutions, information and incentives shape governance and economic outcomes.
+
+## Digital Governance
+
+I study how digital technologies reshape government organisations, bureaucratic decision-making and state capacity, with particular attention to data governance, administrative coordination and algorithmic governance.
+
+## Political Economy of Development
+
+I examine how political and fiscal incentives shape local government behaviour and economic development in China. My interests include local public finance, government debt, cadre incentives, industrial policy and state–business relations.
+
+## Chinese Communist Party: History and Organisation
+
+My earlier research focused on the history, organisation and theory of the Chinese Communist Party. This work informs my continuing interest in political institutions, party organisation and elite politics.
+
+## Research methods
+
+Quantitative political economy, causal inference, computational social science, text analysis and institutional analysis.
+
+## Publications
+
+### Digital humanities
+
+- **Han, Z.** (2025). The Crisis of “The End of History” Behind the Cyberpunk Craze. *Science Fiction Humanities*, (01), 23–35. 赛博朋克热背后的“历史终结”危机 (in Chinese).
+
+### Party theory
+
+- Wang, T., & **Han, Z.** (2023). Quadri-logic Implied in “Three Musts” Organizational Norms. *Theoretical Horizon*, (03), 81–87. “三个务必”思想的四重逻辑 (in Chinese). [DOI](https://doi.org/10.19632/j.cnki.11-3953/a.2023.03.012)
+
+### Other publications
+
+- Han, Z., et al. (2025). Youth Roundtable: Science Fiction Research and Creative Practice from Interdisciplinary Perspectives. *Science Fiction Humanities*, (01), 171–190. [Roundtable]
+
+[Full publication records and links](publications.qmd).
