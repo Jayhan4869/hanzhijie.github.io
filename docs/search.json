@@ -1,86 +1,79 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "韩志杰的个人主页"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Zhijie Han",
     "section": "",
-    "text": "Z.Han18@lse.ac.uk\n  \n  \n    \n     Jayhan4869\n  \n  \n    \n     CNKI\n  \n  \n    \n     小红书\n  \n  \n    \n     CV\n  \n\n  \n  \nZhijie Han is a political science researcher specializing in political economy, party and elite politics, and public administration, with a particular focus on Chinese governance and digital-state capacity.\nHis research examines how institutional design, cadre incentives, and digital governance tools shape political control, policy implementation, and fiscal and developmental outcomes. Methodologically, he combines causal inference, text-as-data approaches, and large-scale elite biographical data, drawing on both qualitative institutional analysis and quantitative empirical strategies such as DID, RDD, and panel models.\nZhijie has conducted extensive research on Chinese political elites, including the construction and analysis of large-scale career databases. His recent projects also extend to digital governance and AI in social science, including the evaluation of LLM-generated silicon samples for political research.\nHis work has been presented at major international conferences, including the Midwest Political Science Association (MPSA) and the International Conference on Political Sociology, and published in peer-reviewed journals in political theory and political sociology. He is currently pursuing advanced training in political science and political economy at the London School of Economics and Political Science.\n\n\n\n2025 – Present: MSc in Political Science (Political Science & Political Economy), London School of Economics and Political Science\n2022 - 2025: M.Phil. in Marxist Theory, University of Chinese Academy of Sciences, specializing in Chinese Communist Party History and Party Building\n2018 - 2022: B.A. in Management (Joint Honors Program in Politics, Law, and Sociology), Peking University, majoring in public administration"
+    "text": "PhD Researcher · Lau China Institute · King's College London\n\n\nI am a doctoral researcher at the Lau China Institute, King's College London. My current research focuses on digital governance and the political economy of development in China, with particular attention to local government behaviour, public finance and state capacity. My earlier work examined Chinese Communist Party history and organisation.\n\nI use quantitative and computational methods, including causal inference and text analysis, alongside institutional analysis. I am interested in how changes in information, resources and decision-making authority affect policy implementation and economic development.\n\nI hold an MSc in Political Science (Political Science and Political Economy) from the London School of Economics and Political Science, an MPhil in Political Science from the University of Chinese Academy of Sciences, and a BA in Public Management from Peking University.\n\n[Research](research.qmd) · [CV](CV.md) · [Contact](contact.qmd)\n\n\n## Recent activities\n\n\n\n\n[All activities](activities.qmd)"
   },
   {
-    "objectID": "index.html#background",
-    "href": "index.html#background",
-    "title": "Zhijie Han",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "2025 – Present: MSc in Political Science (Political Science & Political Economy), London School of Economics and Political Science\n2022 - 2025: M.Phil. in Marxist Theory, University of Chinese Academy of Sciences, specializing in Chinese Communist Party History and Party Building\n2018 - 2022: B.A. in Management (Joint Honors Program in Politics, Law, and Sociology), Peking University, majoring in public administration"
+    "text": "For my current biography and academic background, please see the [home page](index.qmd)."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research focuses on digital governance and the political economy of development in China, building on my earlier work on Chinese Communist Party history and organisation. Across these areas, I am interested in how political institutions, information and incentives shape governance and economic outcomes.\n\n## Digital Governance\n\nI study how digital technologies reshape government organisations, bureaucratic decision-making and state capacity, with particular attention to data governance, administrative coordination and algorithmic governance.\n\n## Political Economy of Development\n\nI examine how political and fiscal incentives shape local government behaviour and economic development in China. My interests include local public finance, government debt, cadre incentives, industrial policy and state–business relations.\n\n## Chinese Communist Party: History and Organisation\n\nMy earlier research focused on the history, organisation and theory of the Chinese Communist Party. This work informs my continuing interest in political institutions, party organisation and elite politics.\n\n## Research methods\n\nQuantitative political economy, causal inference, computational social science, text analysis and institutional analysis.\n\n## Publications\n\n### Digital humanities\n\n- **Han, Z.** (2025). The Crisis of “The End of History” Behind the Cyberpunk Craze. *Science Fiction Humanities*, (01), 23–35. 赛博朋克热背后的“历史终结”危机 (in Chinese).\n\n### Party theory\n\n- Wang, T., & **Han, Z.** (2023). Quadri-logic Implied in “Three Musts” Organizational Norms. *Theoretical Horizon*, (03), 81–87. “三个务必”思想的四重逻辑 (in Chinese). [DOI](https://doi.org/10.19632/j.cnki.11-3953/a.2023.03.012)\n\n### Other publications\n\n- Han, Z., et al. (2025). Youth Roundtable: Science Fiction Research and Creative Practice from Interdisciplinary Perspectives. *Science Fiction Humanities*, (01), 171–190. [Roundtable]\n\n[Full publication records and links](publications.qmd)."
+  },
+  {
+    "objectID": "activities.html",
+    "href": "activities.html",
+    "title": "Activities",
+    "section": "",
+    "text": "Selected academic presentations, reading-group contributions and public engagement.\n\n\n\n\n## Reading-group announcements\n\nOfficial WeChat announcements for the three “计算·未来” reading-group sessions, listed together in the order supplied by the author.\n\n- [Original announcement 1 (WeChat, in Chinese)](https://mp.weixin.qq.com/s/8Cx91v6YTYAqX2vdu6oVZg)\n- [Original announcement 2 (WeChat, in Chinese)](https://mp.weixin.qq.com/s/o-bjosM6r70DFlzWUDmypg)\n- [Original announcement 3 (WeChat, in Chinese)](https://mp.weixin.qq.com/s/OCif4FKNg3SwpN8x5iBxfA)\n\n## Selected conference presentations\n\n- April 2026 — MPSA Annual Conference, Chicago. *Fiscal Pressure and Tax Governance: How Land Tax Effort Distorts Collection Efficiency in China*.\n- March 2026 — PSA Annual Conference, Oxford. *Digital Discipline? Data-Governance Institution Reform and Local Financing Costs in China*.\n- April 2025 — MPSA Annual Conference, Chicago. *Loyalty versus Expertise: Cadre Promotions in China Before and After the 2018 Institutional Reform*.\n- October 2024 — International Conference on Political Sociology, Bologna. *Democracy, Populism and Vanguardism: The Crisis of Modern Party Theory*.\n- November 2023 — International Forum on Socialism, Guangxi. *The Role of Political Leadership and Party Institutionalization in China’s Modernization*."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "## University teaching\n\nTeaching Assistant, Dialectics of Nature, University of Chinese Academy of Sciences (September 2022 – June 2025). I marked assignments, provided academic support for master's-level courses with over 200 students per class, and supported course administration.\n\n## Tutoring\n\nTutor, The Brilliant Club (September 2026 – present).\n\n## Academic engagement\n\nI also contribute to academic reading groups on computational political science and digital governance. See [Activities](activities.qmd) for details."
   },
   {
     "objectID": "CV.html",
     "href": "CV.html",
     "title": "Curriculum Vitae",
     "section": "",
-    "text": "Email: Z.Han18@lse.ac.uk\nResearch Fields: Political Economy; Party & Elite Politics;\nPublic Administration; Governance\n\n\n\nLondon School of Economics and Political Science (LSE)\nDepartment of Government\nMSc in Political Science (Political Science and Political Economy)\nSep 2025 – Sep 2026\n\nUniversity of Chinese Academy of Sciences (UCAS)\nSchool of Marxism\nM.Phil. in Political Science (Party History and Party Building,\nPolitical Theory)\nSep 2022 – Jun 2025\n\nSupervisor: Prof. Tingda Wang\n\nGPA: 3.83 / 4.0 (Ranked 2nd)\n\nExcellent Master’s Thesis Award\n\n\nPeking University\nSchool of Government\nB.A. in Public Management\nSep 2018 – Jun 2022\n\nHonors Program in Politics, Law, and Sociology\n\nGPA: 3.6 / 4.0\n\n\nUniversity of Oxford\nSt Antony’s College\nInternational Political Summer School:\nThe Politics of the Chinese Party-State\nSummer 2023\n\nSupervisor: Prof. Jean Christopher Mittelstaedt\n\n\n\n\n\n\nHan, Z. (2025).\nThe Crisis of “The End of History” Behind the Cyberpunk Craze.\nScience Fiction Humanities, (01), 23–35.\ndoi: CNKI:SUN:KHRW.0.2025-01-002\n\nAnalyzes technological power and digital governance logics through cyberpunk critique.\n\nWang, T., & Han, Z. (2023).\nQuadri-logic Implied in “Three Musts” Organizational Norms.\nTheoretical Horizon (CSSCI), (03), 81–87.\nhttps://doi.org/10.19632/j.cnki.11-3953/a.2023.03.012\n\nExamines organizational norms and cadre requirements in CCP governance.\n\n\n\n\n\n\n\nMidwest Political Science Association (MPSA), Paper Presentation\n\nInternational Conference on Political Sociology\n\nGraduate workshops and internal seminars on Chinese politics and political economy\n\n\n\n\n\n\nPolitical Economy and State Capacity\n\nParty Organization and Cadre Politics\n\nElite Promotion and Bureaucratic Incentives\n\nDigital Governance and Algorithmic State\n\nCausal Inference and Computational Social Science\n\n\n\n\n\n\nQuantitative Methods:\nDifference-in-Differences (DID), Regression Discontinuity Design (RDD),\nPanel Data Models, Event Study\nComputational Methods:\nText-as-Data, Elite Biographical Databases, LLM-based Classification\nSoftware:\nStata, R, Python, LaTeX, Git\n\n\n\n\n\n\nChinese: Native\n\nEnglish: Academic writing and conference presentation"
+    "text": "[Download my academic CV (PDF)](Zhijie_CV.pdf)\n\nMy CV covers education, research and teaching experience, publications, conference presentations and selected awards.\n\n## Education\n\n- King's College London, Lau China Institute — Chinese Studies Research MPhil/PhD, Oct 2026 – present.\n- London School of Economics and Political Science — MSc in Political Science (Political Science and Political Economy), Sep 2025 – Sep 2026.\n- University of Chinese Academy of Sciences — MPhil in Political Science (Party History and Party Building, Marxist Theory), Sep 2022 – Jun 2025.\n- Peking University — BA in Public Management, Sep 2018 – Jun 2022."
   },
   {
-    "objectID": "CV.html#education",
-    "href": "CV.html#education",
-    "title": "Curriculum Vitae",
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
     "section": "",
-    "text": "London School of Economics and Political Science (LSE)\nDepartment of Government\nMSc in Political Science (Political Science and Political Economy)\nSep 2025 – Sep 2026\n\nUniversity of Chinese Academy of Sciences (UCAS)\nSchool of Marxism\nM.Phil. in Political Science (Party History and Party Building,\nPolitical Theory)\nSep 2022 – Jun 2025\n\nSupervisor: Prof. Tingda Wang\n\nGPA: 3.83 / 4.0 (Ranked 2nd)\n\nExcellent Master’s Thesis Award\n\n\nPeking University\nSchool of Government\nB.A. in Public Management\nSep 2018 – Jun 2022\n\nHonors Program in Politics, Law, and Sociology\n\nGPA: 3.6 / 4.0\n\n\nUniversity of Oxford\nSt Antony’s College\nInternational Political Summer School:\nThe Politics of the Chinese Party-State\nSummer 2023\n\nSupervisor: Prof. Jean Christopher Mittelstaedt"
-  },
-  {
-    "objectID": "CV.html#publications",
-    "href": "CV.html#publications",
-    "title": "Curriculum Vitae",
-    "section": "",
-    "text": "Han, Z. (2025).\nThe Crisis of “The End of History” Behind the Cyberpunk Craze.\nScience Fiction Humanities, (01), 23–35.\ndoi: CNKI:SUN:KHRW.0.2025-01-002\n\nAnalyzes technological power and digital governance logics through cyberpunk critique.\n\nWang, T., & Han, Z. (2023).\nQuadri-logic Implied in “Three Musts” Organizational Norms.\nTheoretical Horizon (CSSCI), (03), 81–87.\nhttps://doi.org/10.19632/j.cnki.11-3953/a.2023.03.012\n\nExamines organizational norms and cadre requirements in CCP governance."
-  },
-  {
-    "objectID": "CV.html#conference-presentations",
-    "href": "CV.html#conference-presentations",
-    "title": "Curriculum Vitae",
-    "section": "",
-    "text": "Midwest Political Science Association (MPSA), Paper Presentation\n\nInternational Conference on Political Sociology\n\nGraduate workshops and internal seminars on Chinese politics and political economy"
-  },
-  {
-    "objectID": "CV.html#research-interests",
-    "href": "CV.html#research-interests",
-    "title": "Curriculum Vitae",
-    "section": "",
-    "text": "Political Economy and State Capacity\n\nParty Organization and Cadre Politics\n\nElite Promotion and Bureaucratic Incentives\n\nDigital Governance and Algorithmic State\n\nCausal Inference and Computational Social Science"
-  },
-  {
-    "objectID": "CV.html#methods-skills",
-    "href": "CV.html#methods-skills",
-    "title": "Curriculum Vitae",
-    "section": "",
-    "text": "Quantitative Methods:\nDifference-in-Differences (DID), Regression Discontinuity Design (RDD),\nPanel Data Models, Event Study\nComputational Methods:\nText-as-Data, Elite Biographical Databases, LLM-based Classification\nSoftware:\nStata, R, Python, LaTeX, Git"
-  },
-  {
-    "objectID": "CV.html#languages",
-    "href": "CV.html#languages",
-    "title": "Curriculum Vitae",
-    "section": "",
-    "text": "Chinese: Native\n\nEnglish: Academic writing and conference presentation"
+    "text": "Zhijie Han  \nLau China Institute  \nKing's College London  \nLondon, United Kingdom\n\n**Email:** [pku1800016962@gmail.com](mailto:pku1800016962@gmail.com)\n\n[GitHub](https://github.com/Jayhan4869) · [CNKI](https://au.cnki.net/author/personalInfo/000057933112) · [ResearchGate](https://www.researchgate.net/profile/Zhijie-Han-4)\n\nI welcome academic correspondence on Chinese political economy, local public finance, digital governance and computational social science."
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "Note\n\n\n\n\n\n\n\n\n\nNoteLinks\n\n\n\n\nCNKI: https://au.cnki.net/author/personalinfo/000057933112\nResearchGate: https://www.researchgate.net/profile/Zhijie-Han-4"
+    "text": "## Links\n\n-   CNKI: <https://au.cnki.net/author/personalinfo/000057933112>\n-   ResearchGate: <https://www.researchgate.net/profile/Zhijie-Han-4>\n\n\n\n \n\n## 期刊论文\n\n-   **韩志杰**. 赛博朋克热背后的“历史终结”危机. **科幻人文**, 2025 (01):23-35. [-Link-](https://kns.cnki.net/kcms2/article/abstract?v=OfZxIIxxsvCwSMm0a3jSIY4G8-gOHL8GRnLuLoLgUjJkQkL4gGv8Uwor5Sh-mf1yJScbgoi2pjWs1YFzjUp94H4a2gr0KCrfU-0QinRgHZ_3OCokOxETFcEPYmhr35aA1ye_j3TSx5cq1iJFO17jkh5XW7ooGD789V0mT-ROK7s=&uniplatform=NZKPT), [-PDF-](https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsnRTWg93%2FbWFyyGfw%2Bu26s5cNG7GpZM9rcxUrJVFJDuDrdF87XVLGd51C8twEUcB%2FgT3WPTGqinMJnEoNwTwyGyDTjll3huHfQW%2FSufz6U4cgpsk8hfHw%2BjJP6l2WkazFw43y6%2BGOCV0kn%2FpJh5EM5zUVI8ryHL0%2F0vT2%2FjgIF3SVp03zbswloZuo9chTkUQVAZ5qYEuH%2Bhdi5IJjVK6fzzaeHgAoiGTZcnfKsq69cjHW0mmSr8kkUR5Q6g3dnHYw%3D%3D)\n-   王庭大, **韩志杰**. “三个务必”思想的四重逻辑. **理论视野**, 2023 (03):81-87. [-Link-](https://kns.cnki.net/kcms2/article/abstract?v=OfZxIIxxsvAEiF18IFV0PIpScwqnbVgi399HPubfbatOs9NTTJorEpo8hfGj1YzNd83AZjIbi9FxIxScGSj9tZGwytF1Y9zTqQYS7n9HnpTxehuoUW567y5_kKkYpxuenEy98ATbWCzP_4cPwGsgPlfcsl1NmImsh762i5XBYwI=&uniplatform=NZKPT), [-PDF-](https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6KdpfnxH0ifbNup32DgGqxCY8FNkEeFLMxKZAXwjK%2BUSc1gsgesbaLbzgCo%2BZbaUjFBV7b5mY%2FmsIpB5E%2FKF94iQVwddxEU3rL3oTHoiWc6PitFK57xT%2B8LhM%2BfEqYWvBGm0igmLMld3nSvbU4a5%2BOkNaUlSU0HSLnl9m7MwOtW%2FIk7dCyT5gDX7KkhlcpPoL%2FZdlgv7q8C%2BP7FPVW3hwYPcqveGzrp%2B41EH7caBaJ8FVkg%3D%3D)"
   },
   {
-    "objectID": "publications.html#期刊论文",
-    "href": "publications.html#期刊论文",
-    "title": "Publications",
-    "section": "期刊论文",
-    "text": "期刊论文\n\n韩志杰. 赛博朋克热背后的“历史终结”危机. 科幻人文, 2025 (01):23-35. -Link-, -PDF-\n王庭大, 韩志杰. “三个务必”思想的四重逻辑. 理论视野, 2023 (03):81-87. -Link-, -PDF-"
+    "objectID": "activities/2026-10-10-digital-government.html",
+    "href": "activities/2026-10-10-digital-government.html",
+    "title": "Digital Government Governance: An Organisational Perspective",
+    "section": "",
+    "text": "**数字政府治理：组织视角**\n\n*Computing the Future* (计算·未来), Session 6 · Reading-group leader\n\nChapter 6 of 《计算政治学概论》. I led Sections 3–5, covering organisational effectiveness, digital bureaucracy and future research directions, with discussion of coordination, discretion and state–business collaboration.\n\nOrganised by Computational Political Science Community and 政治学理论志; livestreamed on WeChat Channels."
+  },
+  {
+    "objectID": "activities/2026-10-31-digital-economy-governance.html",
+    "href": "activities/2026-10-31-digital-economy-governance.html",
+    "title": "Governance of the Digital Economy",
+    "section": "",
+    "text": "**数字经济治理**\n\n*Computing the Future* (计算·未来), Session 9 · Reading-group leader\n\nChapter 9 of 《计算政治学概论》. I contributed as a reading-group leader, discussing governance of the digital economy.\n\nOrganised by Computational Political Science Community and 政治学理论志; livestreamed on WeChat Channels."
+  },
+  {
+    "objectID": "activities/2026-11-28-algorithmic-politics.html",
+    "href": "activities/2026-11-28-algorithmic-politics.html",
+    "title": "Algorithmic Politics and Governance",
+    "section": "",
+    "text": "**算法政治：智能时代国家治理的技术变革与风险调适**\n\n*Computing the Future* (计算·未来), Season 2, Session 13 · Reading-group leader\n\nChapter 14 of 《计算政治学概论》. As one of three reading-group leaders, I led Sections 4–5 on algorithmic risks and governance responses, discussing algorithmic power, transparency, accountability, review and institutional oversight.\n\nOrganised by Computational Political Science Community and 政治学理论志; livestreamed on WeChat Channels."
   }
 ]

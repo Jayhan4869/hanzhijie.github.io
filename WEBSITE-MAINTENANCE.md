@@ -1,10 +1,11 @@
 # Academic website maintenance
 
-This branch is a staged source revision, not a verified live release. Before merging:
-1. Replace root Zhijie_CV.pdf with the author's approved Zhijie_CV_KCL.pdf. Expected Git blob SHA: 3bb136d3e0bbd8104bae0ea446a56b6bc437bccc. Do not publish the older PDF as the new CV.
-2. Confirm actual GitHub Pages source and site URL (default project URL is https://jayhan4869.github.io/hanzhijie.github.io/).
-3. Run quarto render from the repository root and verify generated docs/ pages, portrait, links, PDF and mobile layout. Commit docs/ alongside sources, preserve all other historical resources, then merge and verify the live website.
-4. Check the three WeChat announcements against their event titles before assigning individual links. No attendance numbers have been added.
+## Current release
+The first public release uses checked-in static HTML in docs/ generated from the staged Quarto page sources using a lightweight HTML renderer, because the current deployment environment does not have Quarto installed. This is not a Quarto render. The approved PDF is copied as the same Git blob to docs/Zhijie_CV.pdf and docs/CV.pdf (legacy URL). Original portrait and publication records are retained.
 
-## Updates
-Add one dated QMD record per new activity in activities/. The homepage and activity page list it automatically. Update research and publication records only after confirming status. Keep public CV and website consistent with the approved CV master. Keep private drafts and supporting evidence outside the public repository.
+GitHub Pages source: main /docs (confirmed by the repository owner). Default project URL: https://jayhan4869.github.io/hanzhijie.github.io/
+
+## Future updates
+The QMD files and CV.md are the editable sources. Add one dated QMD record per new activity in activities/. To return to the normal Quarto workflow, install Quarto, run quarto render from the repository root, verify all generated docs/ pages, the portrait, PDF, links and mobile layout, then commit the sources and docs/ together. Verify the actual Pages deployment after merging. Do not treat the static initial release as proof of a successful Quarto build.
+
+Keep the public CV and website consistent with the approved CV master. Update publication and presentation status only after checking the evidence. The three original WeChat announcements are listed together until their exact correspondence to the activities is confirmed. No attendance numbers have been added. Keep private drafts and supporting evidence outside the public repository.

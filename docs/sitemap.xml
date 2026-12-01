@@ -1,19 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://hanzhijie.github.io/about.html</loc>
-    <lastmod>2025-12-29T16:10:25.991Z</lastmod>
-  </url>
-  <url>
-    <loc>https://hanzhijie.github.io/index.html</loc>
-    <lastmod>2025-12-29T16:10:26.003Z</lastmod>
-  </url>
-  <url>
-    <loc>https://hanzhijie.github.io/CV.html</loc>
-    <lastmod>2025-12-29T16:10:25.988Z</lastmod>
-  </url>
-  <url>
-    <loc>https://hanzhijie.github.io/publications.html</loc>
-    <lastmod>2025-12-29T16:33:27.345Z</lastmod>
-  </url>
+  <url><loc>https://jayhan4869.github.io/hanzhijie.github.io/index.html</loc></url>
+  <url><loc>https://jayhan4869.github.io/hanzhijie.github.io/about.html</loc></url>
+  <url><loc>https://jayhan4869.github.io/hanzhijie.github.io/research.html</loc></url>
+  <url><loc>https://jayhan4869.github.io/hanzhijie.github.io/activities.html</loc></url>
+  <url><loc>https://jayhan4869.github.io/hanzhijie.github.io/teaching.html</loc></url>
+  <url><loc>https://jayhan4869.github.io/hanzhijie.github.io/CV.html</loc></url>
+  <url><loc>https://jayhan4869.github.io/hanzhijie.github.io/contact.html</loc></url>
+  <url><loc>https://jayhan4869.github.io/hanzhijie.github.io/publications.html</loc></url>
+  <url><loc>https://jayhan4869.github.io/hanzhijie.github.io/activities/2026-10-10-digital-government.html</loc></url>
+  <url><loc>https://jayhan4869.github.io/hanzhijie.github.io/activities/2026-10-31-digital-economy-governance.html</loc></url>
+  <url><loc>https://jayhan4869.github.io/hanzhijie.github.io/activities/2026-11-28-algorithmic-politics.html</loc></url>
 </urlset>
