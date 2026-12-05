@@ -4,10 +4,12 @@ project:
   resources:
     - Zhijie_CV.pdf
     - google3c1cf47bdf9d2a75.html
+    - images/favicon.svg
+    - images/favicon-96.png
 website:
   title: Zhijie Han
   site-url: https://jayhan4869.github.io/hanzhijie.github.io/
-  favicon: images/site-logo.png
+  favicon: images/favicon-96.png
   navbar:
     background: "#ffffff"
     foreground: "#24384a"

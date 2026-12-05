@@ -12,3 +12,6 @@ Keep the public CV and website consistent with the approved CV master. Update pu
 
 ## Search visibility (2026-12-05)
 Keep the canonical homepage as https://jayhan4869.github.io/hanzhijie.github.io/ (not index.html). The static HTML uses page-specific titles, descriptions, canonical URLs, Open Graph and X metadata, and the homepage ProfilePage/Person JSON-LD. The homepage QMD includes the profile schema and aliases. After a future Quarto render, restore/check the same canonical URLs, homepage links, sitemap and social metadata before publishing; do not add a second canonical tag. Preserve the Search Console verification file in the root and docs/ and its resource entry in _quarto.yml. Only add identity links that the owner confirms. Do not claim Google indexing or rankings without checking Search Console.
+
+## Favicon
+The ZH monogram uses #172D43 and white. Keep images/favicon.svg and images/favicon-96.png in the source and docs/images/; all public HTML pages reference both, and Quarto uses the 96px PNG. Preserve the portrait and original site-logo.png asset. Google Search supports a favicon per hostname, not a separate one for a project subdirectory; the browser icon update does not guarantee a search-result icon.
